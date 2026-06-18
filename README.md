@@ -1,17 +1,32 @@
-# youtube_lite
+# YouTube Lite 🎬
 
-A new Flutter project.
+A YouTube-like mobile app (Android) built with Flutter as a learning project.
 
-## Getting Started
+## Features
+- JWT Authentication (Login + Auto Login)
+- Video listing with search & pagination
+- Video playback with fullscreen & speed control
+- Like / Unlike videos
+- Comments (add & delete)
+- Watch History
+- User Profile
+- Channel Profile & Subscribe/Unsubscribe
+- Secure environment variable setup
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- **Frontend:** Flutter (Android)
+- **State Management:** Provider
+- **Navigation:** go_router
+- **Video Player:** better_player_plus
+- **Local Storage:** shared_preferences
+- **HTTP:** http package
+- **Serialization:** json_serializable + build_runner
 
-A few resources to get you started if this is your first Flutter project:
+## Backend
+Express.js + MongoDB — [Chai aur Backend series](https://youtube.com)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Setup
+1. Clone the repo
+2. Create `.env` file in root:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
