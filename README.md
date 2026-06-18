@@ -23,7 +23,7 @@ A YouTube-like mobile app (Android) built with Flutter as a learning project.
 - **Serialization:** json_serializable + build_runner
 
 ## Backend
-Express.js + MongoDB — [Chai aur Backend series](https://youtube.com)
+Express.js + MongoDB
 
 ## Setup
 1. Clone the repo
